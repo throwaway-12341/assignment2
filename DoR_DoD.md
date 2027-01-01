@@ -34,3 +34,36 @@ as a faculty coordinator, i want to view participation reports so that i can tra
 
 **us-8: manage events**
 as an admin, i want to update or delete event details so that event information remains accurate
+
+
+## Acceptance criteria
+
+###us-1: student registration 
+- **given**: the student is on the registration page
+- **when**: valid details are entered
+- **then**: the system should create a new student account
+
+###us-2: student login
+- **given**: the student has a registered account
+- **when**: correct credentials are entered
+- **then**: the student should be logged in successfully
+
+###us-3: view events
+- **given**: the student is logged in
+- **when**: the events page is opened
+- **then**: a list of upcoming events should be displayed
+
+###us-4: event registration
+- **given**: the student is logged in 
+- **when**: the student clicks on register for an event
+- **then**: the participation should be confirmed
+
+###us-5: add event
+- **given**: the admin is logged in
+- **when**: event details are submitted
+- **then**: the event should be added to the system
+
+###us-6: approve participation
+- **given**: a student has registered for an event
+- **when**: the admin approves the request
+- **then**: the student status should change to approved
